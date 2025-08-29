@@ -1,0 +1,11 @@
+node_modules
+.expo
+.eas
+dist
+build
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+play-console-service-account.json
